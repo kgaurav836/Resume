@@ -2,6 +2,10 @@
 
 A lightweight, responsive portfolio site inspired by Amadeus' deep blue and cyan visual language. It is plain HTML, CSS and JavaScript, so it needs no build step or paid hosting. The site is independently designed and is not an official Amadeus website.
 
+## Live site
+
+https://kgaurav836.github.io/Resume/
+
 ## Preview locally
 
 Open `index.html` in a browser. The Google Fonts link is optional; the page falls back to system fonts if you preview offline.
@@ -14,10 +18,6 @@ Open `index.html` in a browser. The Google Fonts link is optional; the page fall
 4. Wait for the Pages deployment and open the URL shown in that settings page.
 
 GitHub Pages is available for public repositories on GitHub Free. The site is static and has no server-side code. See the [GitHub Pages quickstart](https://docs.github.com/en/pages/quickstart) for current steps.
-
-## Alternative: Cloudflare Pages
-
-You can also import the repository in Cloudflare Pages, choose **Direct Upload** for the folder, or connect GitHub for automatic updates. This site has no build command; use the project folder as the output directory. See [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/).
 
 ## Personal details
 
